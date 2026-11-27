@@ -5,10 +5,15 @@ Atividade Prática 4 · IA e Machine Learning · FMU · Prof. Hercules Ramos
 
 ## Integrantes
 Ana Carolina Sampaio dos Santos - 1680952
+
 Giovanni Pinheiro Bonifatto - 1635819
+
 Hellen Cristhine Souza Atanasio - 1821616
+
 Marcus Vinicius Ladeia Correa - 1515134
+
 Vitória Pereira Cardoso da Silva - 1642685
+
 Yohann Madureira Mazario - 1755472
 
 ## Problema e solução
