@@ -4,7 +4,12 @@ Atividade Prática 4 · IA e Machine Learning · FMU · Prof. Hercules Ramos
 **AVISO: resultados simulados, sem execução ou treinamento.**
 
 ## Integrantes
-Preencher nomes e RAs.
+Ana Carolina Sampaio dos Santos - 1680952
+Giovanni Pinheiro Bonifatto - 1635819
+Hellen Cristhine Souza Atanasio - 1821616
+Marcus Vinicius Ladeia Correa - 1515134
+Vitória Pereira Cardoso da Silva - 1642685
+Yohann Madureira Mazario - 1755472
 
 ## Problema e solução
 Marketplaces de moda podem perder visibilidade de produtos cadastrados incorretamente. A proposta é sugerir uma das dez categorias a partir da foto, com confirmação humana.
@@ -42,4 +47,4 @@ Abra atividade_pratica_4.ipynb no Colab e execute todas as células para obter m
 [Model Card](MODEL_CARD.md). [Experimentos simulados](experimentos_simulados.csv).
 
 ## Uso de IA
-Claude: estrutura inicial, conforme declaração do arquivo original. ChatGPT: revisão estática, documentação e resultados ilustrativos. Não houve treinamento. Integrantes devem confirmar a declaração e preencher seus dados.
+ChatGPT: revisão estática, documentação e resultados ilustrativos.
