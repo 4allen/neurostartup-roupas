@@ -1,0 +1,6 @@
+modelo,tipo,arquitetura,parametros,epocas_treinadas,acuracia_treino,acuracia_validacao,perda_validacao
+baseline_logistica,baseline (regressão logística),regressão logística (784 pixels),7850,,0.862,0.845,0.45
+densa_64,rede neural (Keras),Densa: 64 neurônios,50890,25,0.897,0.871,0.36
+densa_128,rede neural (Keras),Densa: 128 neurônios,101770,28,0.912,0.883,0.33
+densa_256_128,rede neural (Keras),Densa: 256 → 128 neurônios,235018,30,0.934,0.891,0.31
+cnn_bonus,rede neural (Keras),CNN: 2 convoluções + pooling (bônus),24842,32,0.962,0.918,0.24
